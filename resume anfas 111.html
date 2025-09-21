@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anfas K - Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      width: 100%;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .sidebar {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      flex: 1 1 300px;
+      text-align: center;
+    }
+
+    .sidebar img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .sidebar h2 {
+      margin: 10px 0;
+    }
+
+    .sidebar p {
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .sidebar hr {
+      border: 0;
+      height: 1px;
+      background: #f1c40f;
+      margin: 15px 0;
+    }
+
+    .main {
+      flex: 2 1 500px;
+      padding: 20px;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section h3 {
+      margin-bottom: 10px;
+      color: #2c3e50;
+      border-bottom: 2px solid #f1c40f;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .section p, .section li {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li::before {
+     
+      color: #27ae60;
+      font-weight: bold;
+    }
+
+    /* Responsive design */
+    @media (max-width: 768px) {
+      body {
+        padding: 10px;
+      }
+      .container {
+        flex-direction: column;
+      }
+      .sidebar, .main {
+        flex: 1 1 100%;
+        text-align: left;
+      }
+      .sidebar img {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <img src="/Users/anfas/Desktop/825adfe7-10c3-41ec-b64e-3822365929d5.jpg" alt="Profile Photo">
+      <h2>Anfas K</h2>
+      <p>Web Developer | Programmer</p>
+      <hr>
+      <h3>Contact</h3>
+      <p>Email: anfask304@gmail.com</p>
+      <p>Phone: +91 9544857269</p>
+      <p>Location: Wayanad, Kerala</p>
+      <hr>
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python, Java</li>
+        <li>Database Management</li>
+        <li>Git & GitHub</li>
+        <li>Problem Solving</li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <div class="section">
+        <h3>Profile</h3>
+        <p>Motivated individual with interest in software development, strong communication skills, and ability to adapt in dynamic environments. Passionate about learning new technologies and building impactful solutions.</p>
+      </div>
+
+      <div class="section">
+        <h3>Education</h3>
+        <p><strong>University of Delhi</strong><br>Bachelor of Science (Hons) in Computer Science, 2021 – 2024</p>
+        <p><strong>WOHSS Pinangode</strong><br>Higher Secondary Education (NCERT), 2018 – 2021</p>
+      </div>
+
+      <div class="section">
+        <h3>Internship Programs</h3>
+        <p><strong>Intern at 2Cloud</strong><br>July – December 2024</p>
+      </div>
+
+      <div class="section">
+        <h3>Projects</h3>
+        <ul>
+          <li>Portfolio Website – Personal website showcasing skills and projects.</li>
+          <li>Student Management System – Database-driven web app for managing student data.</li>
+          <li>Weather App – Real-time weather forecast using API integration.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Languages</h3>
+        <ul>
+          <li>English – Fluent</li>
+          <li>Hindi – Fluent</li>
+          <li>Malayalam – Native</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
